@@ -1,0 +1,5 @@
+subscription_plan,total_users,active_users,avg_monthly_spend,avg_spend_excl_outliers
+Standard,3522,3015.0,23.23,23.23
+Premium,3507,2973.0,20.9,20.9
+Basic,1966,1669.0,19.92,19.92
+Premium+,1005,862.0,19.68,19.68

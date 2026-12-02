@@ -1,0 +1,11 @@
+user_id,first_name,last_name,subscription_plan,total_sessions,total_hours_watched
+user_03869,Stephanie,Perry,Premium,15,40.56
+user_01134,James,Smith,Premium,11,34.66
+user_00811,Shawn,Dixon,Standard,15,33.95
+user_02222,Troy,Hubbard,Basic,12,33.92
+user_06269,Joshua,Jackson,Basic,13,33.81
+user_08824,Deborah,Berry,Standard,10,32.88
+user_04103,Mary,Burns,Premium,18,32.87
+user_07872,Wendy,Miller,Standard,9,31.35
+user_00206,Michael,Friedman,Standard,11,30.88
+user_02416,Julie,Davis,Basic,19,30.86
