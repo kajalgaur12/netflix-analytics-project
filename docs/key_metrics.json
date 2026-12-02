@@ -1,0 +1,25 @@
+{
+  "users": 10000,
+  "active_users_pct": 85.19,
+  "sessions": 88229,
+  "hours_watched": 96612.0,
+  "avg_session_min": 65.7,
+  "median_session_min": 51.2,
+  "avg_completion_pct": 49.95,
+  "titles_in_library": 1000,
+  "reviews": 15000,
+  "avg_review_rating": 3.66,
+  "overall_ctr_pct": 15.1,
+  "zero_click_search_pct": 51.08,
+  "statistical_tests_p_values": {
+    "CTR differs by recommendation type": 0.5953,
+    "CTR differs by list position": 0.1145,
+    "Watches per title differ by genre": 0.3864,
+    "Completion rate differs by genre": 0.448,
+    "Session length differs by device": 0.0345,
+    "IMDb rating predicts watch count": 0.4604,
+    "Monthly sessions trend up or down": 0.9291
+  },
+  "bonferroni_alpha": 0.0071,
+  "corr_titles_vs_watches_by_genre": 0.996
+}
