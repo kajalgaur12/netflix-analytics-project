@@ -1,1 +1,0 @@
-{"$schema":"https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json","name":"17945798a999f09d3934","position":{"x":688,"y":400,"z":6000,"height":64,"width":336,"tabOrder":6000},"visual":{"visualType":"textbox","objects":{"general":[{"properties":{"paragraphs":[{"textRuns":[{"value":""}]}]}}]},"drillFilterOtherVisuals":true}}
